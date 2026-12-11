@@ -9,7 +9,7 @@ I don't just write code. I design systems that are secure, scalable, maintainabl
 </p>
 
 <p align="center">
-  <a href="https://jayprajapati-official.vercel.app/" target="_blank">
+  <a href="https://jayprajapati-dev.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Firefox&logoColor=white" />
   </a>
   <a href="https://github.com/jayprajapati-dev">
@@ -216,7 +216,7 @@ Technology changes every day, but good engineering principles stay the same.
 
 # 📫 Connect With Me
 
-- 🌐 Portfolio: https://jayprajapati-official.vercel.app/
+- 🌐 Portfolio: https://jayprajapati-dev.netlify.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/jayprajapati171120/
 - 💻 GitHub: https://github.com/jayprajapati-dev
 - 📧 Email: prajapatijay17112007@gmail.com
