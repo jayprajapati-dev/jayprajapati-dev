@@ -1,11 +1,13 @@
 <h1 align="center">Hi 👋, I'm Jay Prajapati</h1>
 
 <h3 align="center">
-Full-Stack Developer • Systems Thinker • Building Secure & Scalable Web Applications
+IT Student • Aspiring Data Analyst • AI-Assisted Developer - Full-Stack Developer • Systems Thinker • Building Secure & Scalable Web Applications
 </h3>
 
 <p align="center">
 I don't just write code. I design systems that are secure, scalable, maintainable, and built for the future.
+  and
+Building tech solutions while transitioning into Data Analytics. I leverage modern tools and AI workflows to build practical, real-world applications.
 </p>
 
 <p align="center">
@@ -31,7 +33,16 @@ I don't just write code. I design systems that are secure, scalable, maintainabl
 
 # 👨‍💻 About Me
 
-I'm **Jay Prajapati**, a Full-Stack Developer from Gujarat, India.
+I'm **Jay Prajapati**, an IT student from Gujarat, India. 
+
+I am currently pursuing my B.E. in Information Technology and have a strong foundation in web development. However, my primary career focus is shifting towards **Data Analytics**. 
+
+My approach is simple:
+- Build practical projects that solve real problems.
+- Use AI coding agents (Cursor, Antigravity) to accelerate development.
+- Learn continuously and adapt to new technologies.
+
+I don't just want to write code. I want to use data and technology to drive better decisions.
 
 I enjoy building software that solves real-world problems, not just websites.
 
@@ -68,7 +79,12 @@ My goal is to build software that continues to work well as users, data, and req
 
 # 🚀 What I Build
 
-I enjoy building software that solves practical problems for businesses, students, and everyday users.
+I enjoy building software and exploring data-driven solutions. Some of my work includes:
+
+- **Web Applications:** Full-stack apps using React, Next.js, and Node.js.
+- **SaaS Platforms:** Projects like ChooseReview (AI-powered reviews) and ChooseBed (PG Management).
+- **Data Dashboards:** (Coming soon) Practical dashboards using Excel, SQL, and Power BI.
+- **AI-Integrated Workflows:** Using AI APIs to automate tasks and generate insights.
 
 Some of the products and systems I build include:
 
@@ -92,6 +108,20 @@ I prefer solving real business problems instead of building projects only for pr
 ---
 
 # 🛠 Tech Stack
+
+## 💻 Development Foundation
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white)
+
+## 📊 Data Analytics (Currently Learning)
+![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
 
 ## 💻 Programming Languages
 
@@ -139,6 +169,10 @@ I prefer solving real business problems instead of building projects only for pr
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-4B5563?style=flat)
 ![AI Integration](https://img.shields.io/badge/AI_Integration-10A37F?style=flat)
 
+## 🤖 AI & Automation
+![AI Tools](https://img.shields.io/badge/AI_Coding_Agents-412991?style=flat&logo=openai&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor_IDE-000000?style=flat)
+
 ---
 
 ## 🛠 Tools
@@ -169,6 +203,11 @@ I prefer solving real business problems instead of building projects only for pr
 ---
 
 # 🌱 Currently Learning
+
+- **Data Analytics:** Advanced Excel, SQL, Power BI, Python (Pandas/NumPy).
+- **Cloud Engineering:** AWS, Linux, Docker fundamentals.
+- **Software Engineering:** Building scalable web apps and API integrations.
+- **AI-Assisted Development:** Prompt engineering and building with AI agents.
 
 - Designing Scalable Software Systems
 - Building High-Performance Backend Services
@@ -225,11 +264,11 @@ Technology changes every day, but good engineering principles stay the same.
 
 # 💬 Quote
 
-> **"Think beyond the code. Build for the future."**
+> **"Building with technology, exploring data, and creating intelligent digital solutions & Think beyond the code. Build for the future."**
 
 ---
 
 <p align="center">
 ⭐ Thank you for visiting my profile.<br>
-Let's build something meaningful.
+Let's build something meaningful & Let's learn, build, and grow together.
 </p>
