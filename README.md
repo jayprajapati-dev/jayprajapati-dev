@@ -11,7 +11,7 @@ Building tech solutions while transitioning into Data Analytics. I leverage mode
 </p>
 
 <p align="center">
-  <a href="https://jayprajapati-dev.netlify.app" target="_blank">
+  <a href="https://jayprajapati-dev.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Firefox&logoColor=white" />
   </a>
   <a href="https://github.com/jayprajapati-dev">
@@ -255,7 +255,7 @@ Technology changes every day, but good engineering principles stay the same.
 
 # 📫 Connect With Me
 
-- 🌐 Portfolio: https://jayprajapati-dev.netlify.app/
+- 🌐 Portfolio: https://jayprajapati-dev.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/jayprajapati171120/
 - 💻 GitHub: https://github.com/jayprajapati-dev
 - 📧 Email: prajapatijay17112007@gmail.com
